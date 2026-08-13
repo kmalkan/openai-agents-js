@@ -1,5 +1,20 @@
 # @openai/agents-extensions
 
+## 0.16.0
+
+### Minor Changes
+
+- b727790: feat: add scripted model, sandbox session, and Realtime testing utilities
+
+### Patch Changes
+
+- 34bd6a5: fix: Forward function-tool strict settings through the AI SDK adapter.
+- aa6dd2d: feat: support Standard Schema tool inputs and structured agent outputs
+- Updated dependencies [b727790]
+- Updated dependencies [85a5ddb]
+- Updated dependencies [aa6dd2d]
+  - @openai/agents-core@0.16.0
+
 ## 0.15.0
 
 ### Patch Changes

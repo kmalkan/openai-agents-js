@@ -1,5 +1,16 @@
 # @openai/agents-core
 
+## 0.16.0
+
+### Minor Changes
+
+- b727790: feat: add scripted model, sandbox session, and Realtime testing utilities
+
+### Patch Changes
+
+- 85a5ddb: fix: apply stacked diff anchors sequentially
+- aa6dd2d: feat: support Standard Schema tool inputs and structured agent outputs
+
 ## 0.15.0
 
 ### Minor Changes
